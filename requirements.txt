@@ -1,0 +1,14 @@
+langchain
+langchain-community
+langchain-anthropic
+chromadb
+sentence-transformers
+anthropic
+requests
+pandas
+scikit-learn
+python-dotenv
+tiktoken
+jupyter
+ipykernel
+pytest
